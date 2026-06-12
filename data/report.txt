@@ -1,0 +1,13 @@
+
+Books Scraping Report
+=====================
+
+Generated on: 2026-06-12 03:08:01
+
+Total books: 20
+
+Average price: 38.05
+
+Most expensive book: 57.25
+
+Cheapest book: 13.99
